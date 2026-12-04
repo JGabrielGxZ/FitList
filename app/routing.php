@@ -1,5 +1,5 @@
 <?php
-require_once "/FitList/app/controller/usuarioController.php";
+require_once __DIR__. "/controller/usuarioController.php";
 $usuarioController = new usuarioController();
 
 $action = $_GET["action"];
